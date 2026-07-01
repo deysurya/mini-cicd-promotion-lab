@@ -1,2 +1,2 @@
 def run():
-    return "cugnotify AGS module, changed by surya"
+    return "cugnotify AGS module, changed by surya."
